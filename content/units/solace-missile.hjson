@@ -24,6 +24,13 @@ engineSize: 4
 trailColor: 84ff89
 missileAccelTime: 10
 buildingDamageMultiplier:0.4
+immunities: [
+    electrified,
+    slow,
+    ew-jam-heavy,
+    ew-jam-weak,
+    ew-jam
+]
 weapons: [
     {
         name: missile-explode
@@ -34,18 +41,18 @@ weapons: [
         shootSound: none
         bullet: {
             type: ExplosionBulletType
-            healPercent:15
+            healPercent:8
             killShooter: true
             keepVelocity: false
-            splashDamage: 225
+            splashDamage: 35
             splashDamageRadius: 130
-            suppressionRange: 280
-            suppressionDuration: 1066
-            buildingDamageMultiplier:0.4
+            suppressionRange: 55
+            suppressionDuration: 210
+            buildingDamageMultiplier:0.225
             lightning: 10
-            lightningDamage: 20
-            lightningLength: 30
-            lightningLengthRand: 10
+            lightningDamage: 12
+            lightningLength: 14
+            lightningLengthRand: 5
             lightningColor: 84FF89
             targetAir:true
             hitEffect: {

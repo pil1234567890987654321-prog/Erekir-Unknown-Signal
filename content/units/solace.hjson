@@ -266,3 +266,9 @@ mineItems: [
 research: {
   parent: supportass
 }
+immunities: [
+    burning,
+    shocked,
+    electrified,
+    ew-jam-weak
+]

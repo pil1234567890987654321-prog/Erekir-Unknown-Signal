@@ -1,0 +1,69 @@
+type: missile
+template: MissileUnitType
+
+speed: 4.6
+lifetime: 330
+rotateSpeed: 3
+missileAccelTime: 50
+hitSize: 6
+health: 210
+
+outlines: false
+flying: true
+lowAltitude: true
+targetAir: false
+controller: MissileAI
+
+isEnemy: false
+allowedInPayloads: false
+playerControllable: false
+physics: false
+useUnitCap: false
+createWreck: false
+createScorch: false
+hidden: true
+
+engineOffset: 6
+engineSize: 3.1
+engineColor: e77864
+trailColor: e77864
+trailLength: 18
+fogRadius: 6
+
+weapons: [
+    {
+        shootCone: 360
+        mirror: false
+        reload: 1
+        shootOnDeath: true
+        shootSound: none
+        bullet: {
+            type: ExplosionBulletType
+            killShooter: true
+            keepVelocity: false
+            splashDamage: 700            # <<< урон КАЖДОЙ ракеты (залп = ×2)
+            splashDamageRadius: 65       # 65 / 8 ≈ 8.1 блока, как у Карбида
+            buildingDamageMultiplier: 0.1   # -90% по постройкам
+            collidesAir: false
+            hitColor: e77864
+            hitEffect: massiveExplosion
+            fragBullets: 7
+            fragLifeMin: 0.1
+            fragBullet: {
+                type: ArtilleryBulletType
+                speed: 3.4
+                damage: 32
+                splashDamage: 32
+                splashDamageRadius: 40
+                buildingDamageMultiplier: 0.2
+                width: 10
+                height: 10
+                lifetime: 60
+                collidesTiles: false
+                frontColor: f5a68a
+                backColor: e77864
+                hitColor: e77864
+            }
+        }
+    }
+]

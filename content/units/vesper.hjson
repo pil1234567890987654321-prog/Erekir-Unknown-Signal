@@ -2,7 +2,7 @@ type: payload
 template: ErekirUnitType
 
 flying: true
-payloadCapacity: 3600
+payloadCapacity: 4356
 pickupUnits: true
 
 faceTarget: true
@@ -31,8 +31,8 @@ rotateSpeed: 1.0
 accel: 0.04
 
 health: 32000
-armor: 22
-hitSize: 102
+armor: 32
+hitSize: 104
 researchCostMultiplier: 4.5
 
 itemCapacity: 250
@@ -42,492 +42,607 @@ mineSpeed: 15.5
 mineTier: 6
 mineWalls: true
 mineItems: [
-  beryllium
-  graphite
-  tungsten
+    beryllium
+    graphite
+    tungsten
 ]
 
 engineOffset: 0
 engineSize: 0
 engineLayer: 114
 engines: [
-  {
-    x: -0.12
-    y: -42
-    radius: 7
-    rotation: -90
-  }
-  {
-    x: -13.2
-    y: -38.7
-    radius: 5
-    rotation: -90
-  }
-  {
-    x: 13.2
-    y: -38.7
-    radius: 5
-    rotation: -90
-  }
+    {
+        x: -0.12
+        y: -42
+        radius: 7
+        rotation: -90
+    }
+    {
+        x: -13.2
+        y: -38.7
+        radius: 5
+        rotation: -90
+    }
+    {
+        x: 13.2
+        y: -38.7
+        radius: 5
+        rotation: -90
+    }
 ]
 
 mineRange: 160
 mineBeamOffset: 32
 
 parts: [
-  {
-    type: RegionPart
-    suffix: -main
-    outline: false
-    layerOffset: -0.001
-  }
-  {
-    type: RegionPart
-    suffix: -wingbig-left
-    outline: false
-    layerOffset: -0.01
-    moveX: -3
-    moveRot: 0
-  }
-  {
-    type: RegionPart
-    suffix: -wingbig-right
-    outline: false
-    layerOffset: -0.01
-    moveX: 3
-    moveRot: 0
-  }
-  {
-    type: RegionPart
-    suffix: -wingsmall-left
-    outline: false
-    layerOffset: 0.01
-    moveY: 3
-  }
-  {
-    type: RegionPart
-    suffix: -wingsmall-right
-    outline: false
-    layerOffset: 0.01
-    moveY: 3
-  }
+    {
+        type: RegionPart
+        suffix: -main
+        outline: false
+        layerOffset: -0.001
+        heatColor: 7bfba9
+        heatProgress: warmup
+    }
+    {
+        type: RegionPart
+        suffix: -wingbig-left
+        outline: false
+        layerOffset: -0.01
+        weaponIndex: 1
+        progress: warmup
+        moveX: -3
+        moveY: -1.5
+        moveRot: 2
+        heatColor: 7bfba9
+        heatProgress: warmup
+    }
+    {
+        type: HaloPart
+        weaponIndex: 0
+        progress: warmup
+        mirror: true
+        x: 37.8
+        y: 41
+        tri: true
+        shapes: 4
+        radius: 1.8
+        triLength: 0
+        triLengthTo: 38
+        haloRadius: 0
+        rotateSpeed: 0.6
+        color: 7bfba900
+        colorTo: ffffffff
+        layerOffset: 3
+    }
+    {
+        type: ShapePart
+        weaponIndex: 0
+        progress: warmup
+        mirror: true
+        x: 37.8
+        y: 41
+        circle: true
+        hollow: true
+        stroke: 0
+        strokeTo: 1.2
+        radius: 5
+        radiusTo: 9
+        color: 7bfba900
+        colorTo: 7bfba9ff
+        layerOffset: 3
+    }
+    {
+        type: ShapePart
+        weaponIndex: 0
+        progress: warmup
+        mirror: true
+        x: 37.8
+        y: 41
+        circle: true
+        radius: 16
+        color: 34d78100
+        colorTo: 34d78133
+        layerOffset: 2
+    }
+    {
+        type: ShapePart
+        weaponIndex: 0
+        progress: warmup
+        mirror: true
+        x: 37.8
+        y: 41
+        circle: true
+        radius: 10
+        color: 7bfba900
+        colorTo: 7bfba966
+        layerOffset: 2
+    }
+    {
+        type: ShapePart
+        weaponIndex: 0
+        progress: warmup
+        mirror: true
+        x: 37.8
+        y: 41
+        circle: true
+        radius: 5
+        color: ffffff00
+        colorTo: ffffffff
+        layerOffset: 2
+    }
+    {
+        type: ShapePart
+        weaponIndex: 0
+        progress: warmup
+        x: 0
+        y: 0
+        circle: true
+        radius: 55
+        color: 34d78100
+        colorTo: 34d78122
+        layerOffset: -0.02
+    }
+    {
+        type: RegionPart
+        suffix: -wingbig-right
+        outline: false
+        layerOffset: -0.01
+        weaponIndex: 0
+        progress: warmup
+        moveX: 3
+        moveY: -1.5
+        moveRot: -2
+        heatColor: 7bfba9
+        heatProgress: warmup
+    }
+    {
+        type: RegionPart
+        suffix: -wingsmall-left
+        outline: false
+        layerOffset: 0.01
+        weaponIndex: 5
+        progress: warmup
+        moveY: 3
+        moves: [
+            { progress: recoil, y: -4 }
+        ]
+    }
+    {
+        type: RegionPart
+        suffix: -wingsmall-right
+        outline: false
+        layerOffset: 0.01
+        weaponIndex: 4
+        progress: warmup
+        moveY: 3
+        moves: [
+            { progress: recoil, y: -4 }
+        ]
+    }
 ]
 
 weapons: [
-  {
-    name: vesper-emitter
-    x: 37.8
-    y: 38
-    mirror: true
-    alternate: false
-    rotate: true
-    rotateSpeed: 1.2
-    rotationLimit: 25
-    shootCone: 360
-    reload: 30
-    recoil: 0
-    buildingDamageMultiplier:0.25
-    alwaysContinuous: true
-    shootSound: beamMeltdown
-    shootSoundVolume: 2
-    initialShootSound: shootconfa
-    linearWarmup: true
-    shootWarmupSpeed: 0.02
-    minWarmup: 0.999
-    armorMultiplier: 2
-    bullet: {
-      type: ContinuousLaserBulletType
-      armorMultiplier: 2
-      damage: 51.2
-      damageInterval: 3
-      length: 430
-      width: 14
-      lifetime: 20
-      fadeTime: 16
-      largeHit: true
-      collidesAir: 
-      shake: 2.2
-      hitEffect: hitMeltdown
-      despawnEffect: none
-      smokeEffect: none
-      shootEffect: none
-      incendChance: 0
-      status: overheating
-      statusDuration: 180
-      buildingDamageMultiplier: 0.35
-      colors: [34d78155, 34d781aa, 7bfba9, ffffff]
-    }
-  }
-  {
-    name: vesper-arc
-    x: -0.12
-    y: 1.5
-    mirror: false
-    rotate: false
-    controllable: false
-    autoTarget: true
-    alwaysShooting: false
-    reload: 150
-    recoil: 0
-    shootCone: 360
-    shootSound: none
-    bullet: {
-      type: BasicBulletType
-      speed: 0
-      lifetime: 1
-      rangeOverride: 280
-      collides: false
-      collidesAir: true
-      collidesGround: true
-      damage: 0
-      shootEffect: none
-      smokeEffect: none
-      despawnEffect: none
-      hitEffect: none
-      status: ew-jam-heavy
-      statusDuration: 180
-      lightning: 30
-      lightningLength: 40
-      lightningLengthRand: 10
-      lightningDamage: 55
-      lightningCone: 360
-      lightningAngle: 0
-      lightningColor: 7bfba9
-      lightningType: {
-        type: BulletType
-        damage: 25
-        lifetime: 10
-        collidesAir: true
-        collidesGround: true
-        hittable: false
-        status: ew-jam-heavy
-        statusDuration: 180
-        hitEffect: hitLancer
-        despawnEffect: none
+    {
+        name: vesper-emitter
+        x: 37.8
+        y: 38
+        mirror: true
+        alternate: false
+        rotate: true
+        rotateSpeed: 1.2
+        rotationLimit: 25
+        shootCone: 360
+        continuous: true
+        reload: 270
+        recoil: 0
         buildingDamageMultiplier: 0.25
-      }
+        //alwaysContinuous: true
+        shootSound: beamMeltdown
+        shootSoundVolume: 2
+        initialShootSound: shootconfa
+        linearWarmup: true
+        shootWarmupSpeed: 0.02
+        minWarmup: 0.999
+        armorMultiplier: 2
+        bullet: {
+            type: ContinuousLaserBulletType
+            armorMultiplier: 2
+            damage: 51.2
+            damageInterval: 3
+            length: 430
+            width: 14
+            lifetime: 150
+            fadeTime: 16
+            largeHit: true
+            collidesAir:
+            shake: 2.2
+            hitEffect: hitMeltdown
+            despawnEffect: none
+            smokeEffect: none
+            shootEffect: none
+            incendChance: 0
+            status: overheating
+            statusDuration: 180
+            buildingDamageMultiplier: 0.35
+            colors: [34d78155, 34d781aa, 7bfba9, ffffff]
+        }
     }
-  }
-  {
-    name: vesper-lance
-    x: -0.12
-    y: 14
-    mirror: false
-    alternate: false
-    rotate: true
-    rotateSpeed: 2.5
-    rotationLimit: 0
-    shootCone: 1
-    reload: 300
-    recoil: 0
-    buildingDamageMultiplier:0.4
-    armorMultiplier: 4
-    status:unmoving
-    statusDuration:150
-    chargeSound: chargeCorvus
-    shootSound: shootCorvus
-    shootSoundVolume: 2
-    shoot: {
-      type: ShootPattern
-      firstShotDelay: 100
+    {
+        name: vesper-arc
+        x: -0.12
+        y: 1.5
+        mirror: false
+        rotate: false
+        controllable: false
+        autoTarget: true
+        alwaysShooting: false
+        reload: 150
+        recoil: 0
+        shootCone: 360
+        shootSound: none
+        bullet: {
+            type: BasicBulletType
+            speed: 0
+            lifetime: 1
+            rangeOverride: 280
+            collides: false
+            collidesAir: true
+            collidesGround: true
+            damage: 0
+            shootEffect: none
+            smokeEffect: none
+            despawnEffect: none
+            hitEffect: none
+            status: ew-jam-heavy
+            statusDuration: 180
+            lightning: 30
+            lightningLength: 40
+            lightningLengthRand: 10
+            lightningDamage: 55
+            lightningCone: 360
+            lightningAngle: 0
+            lightningColor: 7bfba9
+            lightningType: {
+                type: BulletType
+                damage: 25
+                lifetime: 10
+                collidesAir: true
+                collidesGround: true
+                hittable: false
+                status: ew-jam-heavy
+                statusDuration: 180
+                hitEffect: hitLancer
+                despawnEffect: none
+                buildingDamageMultiplier: 0.25
+            }
+        }
     }
-    bullet: {
-      type: LaserBulletType
-      damage: 750
-      length: 520
-      armorMultiplier: 4
-      width: 40
-      lifetime: 90
-      collidesAir: true
-      largeHit: true
-      pierceArmor: true
-      status: ew-jam-heavy
-      statusDuration: 240
-      buildingDamageMultiplier: 0.75
-      hitEffect: hitLancer
-      shootEffect: none
-      smokeEffect: none
-
-      lightningSpacing: 32
-      lightningLength: 15
-      lightningDamage: 75
-      lightningColor: 7bfba9
-      colors: [34d78155, 7bfba9, ffffff]
-      chargeEffect: {
-        type: WaveEffect
-        sizeFrom: 40
-        sizeTo: 4
-        strokeFrom: 0
-        strokeTo: 3
-        lifetime: 25
-        colorFrom: 7bfba900
-        colorTo: ffffff
-        lightOpacity: 0
-      }
-    }
-  }
-  {
-    name: vesper-missile
-    x: 21
-    y: 51.4
-    mirror: true
-    alternate: true
-    rotate: false
-    reload: 90
-    recoil: 0
-    shootCone: 40
-    inaccuracy: 5
-    velocityRnd: 0.12
-    shootSound: shootMissileSmall
-    shoot: {
-      type: ShootPattern
-      shots: 2
-      shotDelay: 5
-    }
-    bullet: {
-      type: MissileBulletType
-      speed: 5
-      damage: 55
-      splashDamage: 120
-      splashDamageRadius: 44
-      lifetime: 80
-      homingPower: 0.14
-      homingRange: 220
-      collidesAir: true
-      width: 16
-      height: 25
-      backColor: 34d781
-      frontColor: ffffff
-      trailColor: 7bfba9
-      trailLength: 12
-      trailWidth: 2
-      status: ew-jam
-      statusDuration: 180
-      buildingDamageMultiplier: 0.5
-      shootEffect: none
-      smokeEffect: none
-      hitEffect: hitLancer
-      despawnEffect: hitLancer
-    }
-  }
-  {
-    name: vesper-missile
-    x: 21
-    y: 51.4
-    mirror: true
-    alternate: true
-    rotate: false
-    reload: 90
-    recoil: 0
-    shootCone: 40
-    inaccuracy: 5
-    velocityRnd: 0.12
-    shootSound: none
-    chargeSound: none
-    shoot: {
-      type: ShootPattern
-      shots: 2
-      firstShotDelay: 10
-      shotDelay: 5
-    }
-    bullet: {
-      type: MissileBulletType
-      speed: 5
-      damage: 55
-      splashDamage: 120
-      splashDamageRadius: 44
-      lifetime: 80
-      homingPower: 0.14
-      homingRange: 220
-      collidesAir: true
-      width: 16
-      height: 25
-      backColor: 34d781
-      frontColor: ffffff
-      trailColor: 7bfba9
-      trailLength: 12
-      trailWidth: 2
-      status: ew-jam
-      statusDuration: 180
-      buildingDamageMultiplier: 0.5
-      shootEffect: none
-      smokeEffect: none
-      hitEffect: hitLancer
-      despawnEffect: hitLancer
-    }
-  }
-  {
-    name: vesper-missile
-    x: 21
-    y: 51.4
-    mirror: true
-    alternate: true
-    rotate: false
-    reload: 90
-    recoil: 0
-    shootCone: 40
-    inaccuracy: 5
-    velocityRnd: 0.12
-    shootSound: shootMissileSmall
-    shoot: {
-      type: ShootPattern
-      shots: 2
-      firstShotDelay: 20
-      shotDelay: 5
-    }
-    bullet: {
-      type: MissileBulletType
-      speed: 5
-      damage: 55
-      splashDamage: 120
-      splashDamageRadius: 44
-      lifetime: 80
-      homingPower: 0.14
-      homingRange: 220
-      collidesAir: true
-      width: 16
-      height: 25
-      backColor: 34d781
-      frontColor: ffffff
-      trailColor: 7bfba9
-      trailLength: 12
-      trailWidth: 2
-      status: ew-jam
-      statusDuration: 180
-      buildingDamageMultiplier: 0.5
-      shootEffect: none
-      smokeEffect: none
-      hitEffect: hitLancer
-      despawnEffect: hitLancer
-    }
-  }
-  {
-    name: vesper-silo
-    x: 21
-    y: 51.4
-    mirror: true
-    alternate: true
-    rotate: false
-    reload: 90
-    recoil: 0
-    shoot: {
-      type: ShootPattern
-      shots: 2
-      shotDelay: 10
-    }
-    shootCone: 360
-    shootSound: shootMissileLarge
-    buildingDamageMultiplier: 0.4
-    bullet: {
-      shootEffect: {
-        type: ParticleEffect
-        particles: 8
-        line: true
+    {
+        name: vesper-lance
+        x: -0.12
+        y: 14
+        mirror: false
+        alternate: false
+        rotate: true
+        rotateSpeed: 2.5
+        rotationLimit: 0
+        shootCone: 1
+        reload: 660
+        recoil: 0
         buildingDamageMultiplier: 0.4
-        length: 24
-        lifetime: 18
-        strokeFrom: 1.6
-        strokeTo: 0
-        lenFrom: 7
-        lenTo: 1
-        colorFrom: ffffff
-        colorTo: d7f08b
-        lightOpacity: 0
-      }
-      smokeEffect: none
-      speed: 0
-      keepVelocity: false
-      collidesAir: false
-      spawnUnit: solace-missile
+        armorMultiplier: 4
+        status: unmoving
+        statusDuration: 150
+        chargeSound: chargeCorvus
+        shootSound: shootCorvus
+        shootSoundVolume: 2
+        shoot: {
+            type: ShootPattern
+            firstShotDelay: 100
+        }
+        bullet: {
+            type: LaserBulletType
+            damage: 750
+            length: 520
+            armorMultiplier: 4
+            width: 40
+            lifetime: 80
+            collidesAir: true
+            largeHit: true
+            pierceArmor: true
+            status: ew-jam-heavy
+            statusDuration: 240
+            buildingDamageMultiplier: 0.75
+            hitEffect: hitLancer
+            shootEffect: none
+            smokeEffect: none
+            lightningSpacing: 32
+            lightningLength: 15
+            lightningDamage: 75
+            lightningColor: 7bfba9
+            colors: [34d78155, 7bfba9, ffffff]
+            chargeEffect: {
+                type: WaveEffect
+                sizeFrom: 40
+                sizeTo: 4
+                strokeFrom: 0
+                strokeTo: 3
+                lifetime: 25
+                colorFrom: 7bfba900
+                colorTo: ffffff
+                lightOpacity: 0
+            }
+        }
     }
-  }
+    {
+        name: vesper-missile
+        x: 21
+        y: 51.4
+        mirror: true
+        alternate: true
+        rotate: false
+        reload: 90
+        recoil: 0
+        shootCone: 40
+        inaccuracy: 5
+        velocityRnd: 0.12
+        shootSound: shootMissileSmall
+        shoot: {
+            type: ShootPattern
+            shots: 8
+            firstShotDelay: 0
+            shotDelay: 5
+        }
+        bullet: {
+            type: MissileBulletType
+            speed: 5
+            damage: 100
+            splashDamage: 120
+            splashDamageRadius: 44
+            lifetime: 80
+            homingPower: 0.14
+            homingRange: 220
+            collidesAir: true
+            width: 16
+            height: 25
+            backColor: 34d781
+            frontColor: ffffff
+            trailColor: 7bfba9
+            trailLength: 12
+            trailWidth: 2
+            status: ew-jam
+            statusDuration: 180
+            buildingDamageMultiplier: 0.5
+            shootEffect: none
+            smokeEffect: none
+            hitEffect: hitLancer
+            despawnEffect: hitLancer
+        }
+    }
+    {
+        name: vesper-silo
+        x: 21
+        y: 51.4
+        mirror: true
+        alternate: true
+        rotate: false
+        reload: 90
+        recoil: 0
+        shoot: {
+            type: ShootPattern
+            shots: 4
+            shotDelay: 10
+        }
+        shootCone: 360
+        shootSound: shootMissileLarge
+        buildingDamageMultiplier: 0.4
+        bullet: {
+            shootEffect: {
+                type: ParticleEffect
+                particles: 8
+                line: true
+                buildingDamageMultiplier: 0.4
+                length: 24
+                lifetime: 18
+                strokeFrom: 1.6
+                strokeTo: 0
+                lenFrom: 7
+                lenTo: 1
+                colorFrom: ffffff
+                colorTo: d7f08b
+                lightOpacity: 0
+            }
+            smokeEffect: none
+            speed: 0
+            keepVelocity: false
+            collidesAir: false
+            spawnUnit: solace-missile
+        }
+    }
+    {
+        name: vesper-io
+        x: -0.12
+        y: 1.5
+        mirror: false
+        rotate: false
+        controllable: false
+        autoTarget: true
+        alwaysShooting: false
+        reload: 420
+        recoil: 0
+        shootCone: 360
+        shootSound: shootMeltdown
+        shoot: {
+            type: ShootPattern
+            firstShotDelay: 30
+        }
+        bullet: {
+            type: BasicBulletType
+            speed: 0
+            lifetime: 1
+            rangeOverride: 120
+            collides: false
+            collidesAir: true
+            collidesGround: true
+            damage: 0
+            splashDamage: 800
+            splashDamageRadius: 120
+            buildingDamageMultiplier: 0.25
+            status: ew-jam-heavy
+            statusDuration: 180
+            shootEffect: none
+            smokeEffect: none
+            hitEffect: none
+            chargeEffect: {
+                type: WaveEffect
+                lifetime: 30
+                sizeFrom: 120
+                sizeTo: 6
+                strokeFrom: 0
+                strokeTo: 3
+                colorFrom: 7cffe600
+                colorTo: ffffff
+                lightOpacity: 0
+            }
+            despawnEffect: {
+                type: MultiEffect
+                effects: [
+                    {
+                        type: WaveEffect
+                        lifetime: 28
+                        sizeFrom: 6
+                        sizeTo: 120
+                        strokeFrom: 5
+                        strokeTo: 0
+                        colorFrom: ffffff
+                        colorTo: 7cffe6
+                        lightOpacity: 0
+                    }
+                    {
+                        type: ParticleEffect
+                        particles: 24
+                        line: true
+                        length: 115
+                        baseLength: 10
+                        lifetime: 24
+                        strokeFrom: 2
+                        strokeTo: 0
+                        lenFrom: 9
+                        lenTo: 1
+                        colorFrom: ffffff
+                        colorTo: 7cffe6
+                        useRotation: false
+                        lightOpacity: 0
+                    }
+                ]
+            }
+        }
+    }
+    {
+        type: PointDefenseWeapon
+        name: vesper-pointdefense
+        x: 21
+        y: 51.4
+        mirror: true
+        reload: 5
+        targetInterval: 4
+        targetSwitchInterval: 8
+        color: 9dfff0
+        bullet: {
+            type: BulletType
+            rangeOverride: 360
+            damage: 350
+            shootEffect: sparkShoot
+            hitEffect: pointHit
+        }
+    }
 ]
 
 range: 430
 
 abilities: [
-  {
-    type: EnergyFieldAbility
-    maxTargets: 35
-    damage: 30
-    range: 345
-    color: d7f08b
-    reload: 30
-    healPercent: 1
-    sameTypeHealMult: 0.256
-    status: ew-jam-weak
-    statusDuration: 180
-    sectors: 6
-    x: -0.12
-    y: 1.5
-  }
-  {
-    type: EnergyFieldAbility
-    maxTargets: 32
-    damage: 30
-    range: 355
-    color: d7f08b
-    reload: 30
-    healPercent: 1
-    sameTypeHealMult: 0.256
-    status: ew-jam
-    statusDuration: 180
-    sectors: 6
-    x: -0.12
-    y: 1.5
-  }
-  {
-    type: ForceFieldAbility
-    radius: 200
-    max: 16000
-    regen: 5.225
-    cooldown: 1110
-    sides: 6
-  }
-  {
-    type: EnergyFieldAbility
-    reload: 30
-    range: 350
-    damage: 40
-    maxTargets: 64
-    hitBuildings: false
-    status: ew-jam-heavy
-    statusDuration: 30
-    healPercent: 0
-    displayHeal: true
-    color: 6fe44d
-    sectors: 8
-    rotateSpeed: 0.8
-    effectRadius: 5
-    x: -0.12
-    y: 1.5
-  }
-  {
-    type: SuppressionFieldAbility
-    active: false
-    orbRadius: 3
-    orbSinScl: 5
-    x: -37.8
-    y: 38
-    color: 7bfba9da
-    particleColor: 34d78190
-    effectColor: 34d78190
-  }
-  {
-    type: SuppressionFieldAbility
-    active: false
-    orbRadius: 3
-    orbSinScl: 5
-    x: 37.8
-    y: 38
-    color: 7bfba9da
-    particleColor: 34d78190
-    effectColor: 34d78190
-  }
+    {
+        type: EnergyFieldAbility
+        maxTargets: 35
+        damage: 30
+        range: 345
+        color: d7f08b
+        reload: 30
+        healPercent: 1
+        sameTypeHealMult: 0.256
+        status: ew-jam-weak
+        statusDuration: 180
+        sectors: 6
+        x: -0.12
+        y: 1.5
+    }
+    {
+        type: EnergyFieldAbility
+        maxTargets: 32
+        damage: 30
+        range: 355
+        color: d7f08b
+        reload: 30
+        healPercent: 1
+        sameTypeHealMult: 0.256
+        status: ew-jam
+        statusDuration: 180
+        sectors: 6
+        x: -0.12
+        y: 1.5
+    }
+    {
+        type: ForceFieldAbility
+        radius: 200
+        max: 16000
+        regen: 5.225
+        cooldown: 1110
+        sides: 6
+    }
+    {
+        type: EnergyFieldAbility
+        reload: 30
+        range: 350
+        damage: 40
+        maxTargets: 64
+        hitBuildings: false
+        status: ew-jam-heavy
+        statusDuration: 30
+        healPercent: 0
+        displayHeal: true
+        color: 6fe44d
+        sectors: 8
+        rotateSpeed: 0.8
+        effectRadius: 5
+        x: -0.12
+        y: 1.5
+    }
+    {
+        type: SuppressionFieldAbility
+        active: false
+        orbRadius: 3
+        orbSinScl: 5
+        x: -37.8
+        y: 38
+        color: 7bfba9da
+        particleColor: 34d78190
+        effectColor: 34d78190
+    }
+    {
+        type: SuppressionFieldAbility
+        active: false
+        orbRadius: 3
+        orbSinScl: 5
+        x: 37.8
+        y: 38
+        color: 7bfba9da
+        particleColor: 34d78190
+        effectColor: 34d78190
+    }
 ]
 
 research: {
-  parent: solace
+    parent: solace
 }
 
 fogRadius: 44
