@@ -247,7 +247,7 @@ weapons: [
         bullet: {
             type: ContinuousLaserBulletType
             armorMultiplier: 2
-            damage: 51.2
+            damage: 102.4
             damageInterval: 3
             length: 430
             width: 14
