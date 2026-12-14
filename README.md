@@ -46,7 +46,8 @@ The mod contains custom:
 - Research logs
 - Story elements
 
-<img width="987" height="556" alt="image" src="https://github.com/user-attachments/assets/1c16d186-8a60-4dd4-8484-57f61dc83214" />
+<img width="584" height="1079" alt="image" src="https://github.com/user-attachments/assets/c9bfa2cc-715e-4440-87fc-b5bc13957034" />
+
 (on this image, there is not all content, containing in the mod)
 
 ## Exploration
@@ -69,7 +70,7 @@ Mods menu.
 ## Requirements
 
 - **Unknown**
-- Mindustry **v158**
+- Mindustry **v160**
 
 ## Localization
 
