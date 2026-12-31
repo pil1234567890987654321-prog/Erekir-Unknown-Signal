@@ -1,0 +1,26 @@
+planet: diamond
+sector: 0
+difficulty: 10
+research: {
+parent: karst
+objectives: [
+    {
+      type: SectorComplete
+      preset: origin
+    }
+    {
+      type: SectorComplete
+      preset: Hexide
+    }
+        {
+      type: SectorComplete
+      preset: Trifecta
+    }
+        {
+      type: SectorComplete
+      preset: arky
+    }
+  ]
+}
+outline:false
+outlines:false
