@@ -1,0 +1,62 @@
+type: GenericCrafter
+
+size: 4
+health: 900
+craftTime: 270
+itemCapacity: 30
+liquidCapacity: 120
+drawLiquidLight: false
+emitLight: true
+lightRadius: 60
+consumes: {
+    # 900 энергии/сек
+    power: 15
+    items: {
+        items: [
+            surge-alloy/5
+            cryxium/7
+            thorium/12
+            phase-fabric/3
+        ]
+    }
+    liquid: {
+        liquid: cyanogen
+        amount: 0.21
+    }
+}
+
+outputItem: Resonite/2
+
+outputLiquid: {
+    liquid: Br
+    amount: 0.18
+}
+
+requirements: [
+    tungsten/250
+    silicon/200
+    carbide/120
+    oxide/100
+]
+
+category: crafting
+research: factory1
+shownPlanets: [erekir]
+ignoreLiquidFullness: true
+drawer: {
+    type: DrawMulti
+    drawers: [
+        { type: DrawRegion, suffix: -bottom }
+        { type: DrawLiquidTile, drawLiquid: cyanogen, padding: 3 }
+        { type: DrawRegion, suffix: -center }
+        { type: DrawLiquidTile, drawLiquid: Br, padding: 11 }
+        { type: DrawDefault }
+        {
+        type: DrawGlowRegion
+        color: 00c8ff
+        alpha: 1
+        glowScale: 10
+        glowIntensity: 1
+    }
+    ]
+}

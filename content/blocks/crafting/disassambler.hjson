@@ -1,0 +1,81 @@
+
+type: HeatProducer
+name: Disassembler
+
+size: 4
+health: 1450
+buildTime: 1500
+updateEffect: {
+    type: ParticleEffect
+    particles: 3
+    lifetime: 35
+    cone: 25
+    length: 5
+    baseLength: 1.2
+    sizeFrom: 2.5
+    sizeTo: 0.5
+    colorFrom: 6f7788
+    colorTo: 20242e
+    offsetY: 3
+}
+rotate: true
+drawArrow: true
+
+heatOutput: 14
+warmupRate: 0.15
+
+craftTime: 55
+itemCapacity: 35
+
+outputItems: [
+    erekir-lost-sectors-obsidian/5
+    tungsten/2
+    silicon/1.5
+]
+
+consumes: {
+    power: 10.5
+    items: [
+        erekir-lost-sectors-granulate/7
+        sand/3
+        graphite/1
+    ]
+}
+
+requirements: [
+    tungsten/120
+    carbide/80
+    silicon/150
+    oxide/60
+    beryllium/100
+]
+
+category: crafting
+shownPlanets: [erekir]
+drawer: {
+  type: DrawMulti
+  drawers: [
+    { type: DrawRegion, suffix: -bottom }
+    { type: DrawDefault }
+    { type: DrawHeatOutput }
+    {
+            type: DrawArcSmelt
+            flameRad: 2
+            circleSpace: 3
+            particles: 45
+            particleRad: 8
+            particleLen: 5
+    }
+  ]
+}
+research: {
+    parent: oxidation-chamber
+    objectives: [
+        {
+            type: SectorComplete
+            preset: caldera-erekir
+        }
+    ]
+}
+ambientSound: loopSmelter
+ambientSoundVolume: 0.28
