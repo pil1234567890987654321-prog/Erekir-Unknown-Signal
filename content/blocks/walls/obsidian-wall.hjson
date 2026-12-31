@@ -1,0 +1,15 @@
+type: Wall
+
+size: 2
+health: 1850
+armor:47
+absorbLasers: true
+flashHit: true
+
+requirements: [
+    obsidian/24
+]
+
+category: defense
+research: tungsten-wall-large
+shownPlanets: [erekir]
