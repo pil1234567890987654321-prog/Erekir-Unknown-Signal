@@ -1,7 +1,0 @@
-{
-   "type": "material",
-   "name": "IRON",
-   "hardness": 2,
-   "cost": 1.0,
-   "radioactivity": 10,
-}
