@@ -2,7 +2,7 @@ displayName: "[[]#ff4a28]Erekir:[[]] [[]#ff8a24]Unknown[[]] [[]#ff3030]Signal[[]
 
 name: "erekir-lost-sectors"
 
-author: "Retro_Seek & Zyruh"
+author: "Retro_Seek & Zykuh"
 
 description:
     '''
@@ -27,8 +27,7 @@ description:
     [[]#00d9ff]• New blocks[[]]
     [[]#00d9ff]• New turrets[[]]
     [[]#00d9ff]• New resources and technologies[[]]
-    [[]#00d9ff]• New sectors to explore[[]]
-    [[]#00d9ff]• New units to create[[]]
+    [[]#00d9ff]• New sectors and planet to explore[[]]
 
     [[]#ff3030]WARNING:[[]]
     [[]#cfcfcf]The source remains unidentified.[[]]
@@ -40,6 +39,6 @@ description:
     [[]#8a8a8a]Languages:[[]] [[]#00d9ff]English[[]], [[]#ff8a24]Russian[[]]
     '''
 
-version: v1.1
+version: v1.2
 
 minGameVersion: 160
