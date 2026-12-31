@@ -191,14 +191,9 @@ drawer: {
 category: turret
 research: breach
 requirements: [
-    graphite/260
-    silicon/175
-    beryllium/130
+    oxide/200
+    silicon/180
+    obsidian/130
 ]
 category: turret
 research: breach
-requirements: [
-    graphite/260
-    silicon/175
-    beryllium/130
-]
