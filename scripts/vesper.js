@@ -1,7 +1,13 @@
+// Vesper: (1) ячейки больших крыльев красятся цветом команды и двигаются ТОЧНО так же, как сами крылья
+//             (сдвиг moveX/moveY и поворот moveRot берутся прямо из частей в vesper.hjson),
+//         (2) две точки, из которых идут лучи строительства (на малых крыльях).
+// Подключение: в scripts/main.js добавь строку  require("vesper");
+// В vesper.hjson должно стоять drawBuildBeam: false, а ячейки крыльев убраны из parts.
+// Если поменяешь moveX / moveY / moveRot / weaponIndex у крыльев в hjson, здесь ничего менять не надо.
 
-var VESPER_BUILD_X = 21;    
-var VESPER_BUILD_Y = 51.4;  
-var VESPER_CELL_Z = 0.02;  
+var VESPER_BUILD_X = 21;    // боковое смещение точек строительства (единицы игры, 8 = клетка)
+var VESPER_BUILD_Y = 51.4;  // вперёд от центра
+var VESPER_CELL_Z = 0.02;   // слой ячеек над крыльями
 
 var vesperType = null, vesperLooked = false;
 var vesperCellL = null, vesperCellR = null;
@@ -9,7 +15,7 @@ var vWingL = null, vWingR = null, vSmallL = null, vSmallR = null;
 var VLayer = Packages.mindustry.graphics.Layer;
 var VRegionPart = Packages.mindustry.entities.part.RegionPart;
 
-
+// ищем часть юнита по суффиксу и читаем её параметры движения; если не нашли, берём запасные значения
 function vesperInfo(suffix, defIdx, mx, my, mr){
     var found = null;
     try{
@@ -21,6 +27,7 @@ function vesperInfo(suffix, defIdx, mx, my, mr){
     return {idx: Math.max(0, found.weaponIndex), mx: found.moveX, my: found.moveY, mr: found.moveRot, ok: true};
 }
 
+// прогресс (warmup) оружия, к которому привязана часть: ровно тот же, что у RegionPart
 function vesperWarm(u, idx){
     try{ return Mathf.clamp(u.mounts[idx].warmup, 0, 1); }catch(e){ return 0; }
 }
@@ -48,12 +55,13 @@ Events.run(Trigger.draw, run(function(){
     Groups.unit.each(cons(function(u){
         if(u.type != vesperType || u.dead || !u.isAdded()) return;
 
-
+        // скрыт туманом войны: не рисуем (если проверка недоступна, просто рисуем)
         try{ if(Vars.state.rules.fog && u.inFogTo(Vars.player.team())) return; }catch(e){}
 
         var rot = u.rotation - 90, v = Tmp.v1;
         var z = (vesperType.lowAltitude ? VLayer.flyingUnitLow : VLayer.flyingUnit) + VESPER_CELL_Z;
 
+        // ячейки больших крыльев: цвет команды, повторяют движение крыла (сдвиг + поворот)
         try{
             for(var s = -1; s <= 1; s += 2){
                 var reg = (s < 0) ? vesperCellL : vesperCellR;
@@ -68,6 +76,7 @@ Events.run(Trigger.draw, run(function(){
             }
         }catch(e){ vesperErr("ячейки", e); }
 
+        // две точки строительства на концах малых крыльев (едут вперёд вместе с ними)
         try{
             for(var k = -1; k <= 1; k += 2){
                 var sm = (k < 0) ? vSmallL : vSmallR;
