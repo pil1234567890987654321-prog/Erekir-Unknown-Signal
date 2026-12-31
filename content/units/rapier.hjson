@@ -1,0 +1,45 @@
+
+type: mech
+template: ErekirUnitType
+
+outlines: false
+speed: 0.75
+armor: 4
+hitSize: 12
+health: 725
+mechStride: 4
+
+weapons: [
+  {
+    name: rapier-weaponr
+    x: 0.85
+    y: 0
+    shootX: 3.25
+    shootY: 4.5
+    mirror: false
+    reload: 35
+    recoil: 1.25
+    bullet: {
+      type: BasicBulletType
+      damage: 14
+      speed: 2
+      lifetime: 80
+    }
+  }
+  {
+    name: rapier-weaponl
+    x: -0.85
+    y: 0
+    shootX: -3.25
+    shootY: 4.5
+    mirror: false
+    reload: 35
+    recoil: 1.25
+    bullet: {
+      type: BasicBulletType
+      damage: 14
+      speed: 2
+      lifetime: 80
+    }
+  }
+]

@@ -247,7 +247,7 @@ weapons: [
         bullet: {
             type: ContinuousLaserBulletType
             armorMultiplier: 2
-            damage: 102.4
+            damage: 51.2
             damageInterval: 3
             length: 430
             width: 14
@@ -343,7 +343,7 @@ weapons: [
         bullet: {
             type: LaserBulletType
             damage: 750
-            length: 520
+            length: 500
             armorMultiplier: 4
             width: 40
             lifetime: 80
@@ -565,7 +565,7 @@ abilities: [
         type: EnergyFieldAbility
         maxTargets: 35
         damage: 30
-        range: 345
+        range: 330
         color: d7f08b
         reload: 30
         healPercent: 1
@@ -580,7 +580,7 @@ abilities: [
         type: EnergyFieldAbility
         maxTargets: 32
         damage: 30
-        range: 355
+        range: 320
         color: d7f08b
         reload: 30
         healPercent: 1
@@ -602,7 +602,7 @@ abilities: [
     {
         type: EnergyFieldAbility
         reload: 30
-        range: 350
+        range: 325
         damage: 40
         maxTargets: 64
         hitBuildings: false
