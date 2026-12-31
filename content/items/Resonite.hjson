@@ -5,6 +5,8 @@ explosiveness: 2.8
 radioactivity: 0.08
 charge: 2.275
 cost:3
+shownPlanets: [erekir]
+buildable: false
 research: {
     parent: surge-alloy
     }

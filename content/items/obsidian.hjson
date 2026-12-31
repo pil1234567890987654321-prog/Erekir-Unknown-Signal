@@ -1,0 +1,13 @@
+type: Item
+color: 373344
+name: Obsidian
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0.5
+cost: 1.8
+healthScaling: 0.75
+shownPlanets: [erekir]
+research: {
+    parent: granulate
+    }
