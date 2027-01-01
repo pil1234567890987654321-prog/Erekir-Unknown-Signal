@@ -176,6 +176,7 @@ weapons: [
             intervalBullets: 1
             intervalBullet: {
                 type: LightningBulletType
+                collidesTeam: true
                 damage: 7
                 buildingDamageMultiplier: 0
                 healPercent: 25
@@ -309,8 +310,10 @@ weapons: [
             bulletInterval: 30
             intervalBullets: 1
             intervalBullet: {
+            
                 type: LightningBulletType
                 damage: 7
+                collidesTeam: true
                 buildingDamageMultiplier: 0
                 healPercent: 25
                 lightningLength: 8
