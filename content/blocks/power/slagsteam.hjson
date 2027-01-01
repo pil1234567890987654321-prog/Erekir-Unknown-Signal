@@ -1,0 +1,56 @@
+name: "Slag Steam Generator"
+description: "Generates power by processing molten slag with water. Produces slag granulate as a byproduct."
+
+size: 3
+health: 970
+buildTime: 605
+
+// PowerGenerator powerProduction is per tick: 8 = 480 power/second.
+powerProduction: 8
+warmupSpeed: 0.035
+effectChance: 0.015
+generateEffect: generatespark
+generateEffectRange: 9
+
+liquidCapacity: 180
+itemCapacity: 30
+
+consumes: {
+    liquids: [
+        slag/0.5
+        water/0.05
+    ]
+}
+
+requirements: [
+    beryllium/350
+    tungsten/300
+    graphite/250
+    silicon/200
+    oxide/150
+]
+
+category: power
+shownPlanets: [erekir]
+
+research: {
+    parent: vent-condenser
+        objectives: [
+        {
+            type: OnSector
+            preset: caldera-erekir
+        }
+    ]
+}
+
+ambientSound: loopSmelter
+ambientSoundVolume: 0.12
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        { type: DrawRegion, suffix: -bottom }
+        { type: DrawLiquidTile, drawLiquid: slag, padding: 4 }
+        { type: DrawDefault }
+    ]
+}

@@ -1,0 +1,24 @@
+type: BeamNode
+health: 150
+fogRadius: 2
+range: 14
+size: 1
+squareSprite: false
+researchCost: [
+  obsidian/180
+  beryllium/360
+]
+buildTime:25
+category: power
+requirements: [
+  beryllium/2
+  obsidian/1
+]
+consumesPower: true
+outputsPower: true
+laserColor1: EEFF7D
+laserColor2: 6A4291FF
+research:{parent:beam-node}
+consumes: {
+    powerBuffered: 2250
+}

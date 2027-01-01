@@ -1,0 +1,44 @@
+
+type: PowerNode
+
+fogRadius: 3
+buildTime: 570
+laserRange: 9
+health: 470
+maxNodes: 16
+size: 2
+
+squareSprite: false
+researchCostMultiplier: 1.2
+
+category: power
+
+research: {
+    parent: obsidian-beams
+    objectives: [
+        {
+            type: SectorComplete
+            preset: karst
+        }
+        {
+            type: SectorComplete
+            preset: powernexus
+        }
+        {
+            type: SectorComplete
+            preset: thicket
+        }
+    ]
+}
+
+requirements: [
+    obsidian/380
+    carbide/125
+    silicon/140
+    surge-alloy/175
+    cryxium/150
+]
+
+laserScale: 0.4
+laserColor1: EEFF7D
+laserColor2: 8a3fda

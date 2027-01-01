@@ -1,0 +1,82 @@
+type: ImpactReactor
+name: Pulsed-Flow Reactor
+
+size: 6
+health: 2025
+buildTime: 3994
+
+# 26500 энергии/сек
+powerProduction: 441.666666
+# разгон ~255 сек
+warmupSpeed: 0.0004514
+
+itemDuration: 140
+itemCapacity: 45
+liquidCapacity: 200
+
+consumes: {
+    # 3000 энергии/сек
+    power: 50
+    item: Resonite
+    liquid: {
+        liquid: hydrogen
+        amount: 0.32
+    }
+}
+
+requirements: [
+    beryllium/600
+    tungsten/550
+    silicon/450
+    carbide/350
+    oxide/250
+    surge-alloy/250
+]
+
+category: power
+research: flux-reactor
+shownPlanets: [erekir]
+
+#ambientSound: loopPulse
+#ambientSoundVolume: 0.2
+
+drawer: {
+    type: DrawMulti
+    drawers: [
+        {
+            type: DrawRegion
+            suffix: -bottom
+        }
+        {
+            type: DrawLiquidTile
+            drawLiquid: hydrogen
+            padding: 4
+        }
+    {
+        type: DrawPlasma
+        plasma1: 0060ff
+        plasma2: 7fe8ff
+    }
+        {
+            # корпус
+            type: DrawDefault
+        }
+        {
+            type: DrawParticles
+            color: 7fd8ff
+            alpha: 0.8
+            particles: 40
+            particleLife: 90
+            particleRad: 18
+            particleSize: 2.5
+            rotateScl: 2
+        }
+    {
+        type: DrawGlowRegion
+        color: 00c8ff
+        alpha: 1
+        glowScale: 15
+        glowIntensity: 1
+    }
+    ]
+}

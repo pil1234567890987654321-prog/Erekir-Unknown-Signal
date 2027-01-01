@@ -1,0 +1,21 @@
+type: PowerNode
+fogRadius: 2
+buildTime:570
+laserRange: 40
+health: 250
+maxNodes: 1
+size: 2
+squareSprite: false
+researchCostMultiplier: 0.5
+category: power
+research: {
+  parent: obsidian-beams}
+requirements: [
+  obsidian/90
+  tungsten/55
+  oxide/95
+  beryllium/25
+]
+laserScale: 1
+laserColor1: EEFF7D
+laserColor2: 8a3fda
