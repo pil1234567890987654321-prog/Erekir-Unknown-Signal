@@ -128,11 +128,14 @@ Events.on(ContentInitEvent, () => {
     block.drawer = new DrawMulti(block.drawer, ring);
 });
 
+
+
 Events.on(ContentInitEvent, () => {
     const wall = Vars.content.block("erekir-lost-sectors-obsidian-wall");
     if (wall == null) { Log.err("стена не найдена"); return; }
 
     wall.buildType = () => extend(Wall.WallBuild, wall, {
-        heal() {} // любое лечение ничего не делает
+        heal() {},
+        damaged() { return false; }
     });
 });
