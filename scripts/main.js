@@ -159,7 +159,7 @@ Events.on(ContentInitEvent, () => {
 
 
 Events.on(ContentInitEvent, () => {
-    const planet = Vars.content.planets().find(p => p.name.startsWith("erekir-lost-sectors-"));
+    const planet = Vars.content.planets().find(p => p.name.startsWith("erekir-lost-sectors-diamond"));
     if (planet == null) { Log.err("астероид не найден"); return; }
 
     Vars.content.blocks().each(b => {
