@@ -153,3 +153,16 @@ Events.on(ContentInitEvent, () => {
         }
     });
 });
+
+
+
+
+
+Events.on(ContentInitEvent, () => {
+    const planet = Vars.content.planets().find(p => p.name.startsWith("erekir-lost-sectors-"));
+    if (planet == null) { Log.err("астероид не найден"); return; }
+
+    Vars.content.blocks().each(b => {
+        if (b.shownPlanets.contains(Planets.erekir)) b.shownPlanets.add(planet);
+    });
+});
