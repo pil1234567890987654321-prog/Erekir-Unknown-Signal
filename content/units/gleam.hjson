@@ -4,7 +4,7 @@ type: flying
 flying: true
 
 health: 500
-hitSize: 14                    # <<< было 10.5: спрайт теперь 22 единицы шириной
+hitSize: 14
 armor: 3
 
 mineFloor: true
@@ -23,7 +23,6 @@ outlines: false
 fogRadius: 20
 lightRadius: 200
 
-# Двигатели в двух "хвостах" спрайта (замерены по пикселям)
 engineOffset: 0
 engineSize: 0
 engines: [
@@ -53,8 +52,6 @@ abilities: [
 
 weapons: [
     {
-        # ЛЕВЫЙ СТВОЛ. Спрайт на полном холсте, поэтому x и y = 0.
-        # Дуло замерено по пикселям: 4.6 влево, 10.4 вперёд.
         name: gleam-weaponl
         x: 0
         y: 0
@@ -64,11 +61,11 @@ weapons: [
         alternate: false
         rotate: false
 
-        reload: 100                  # <<< залп раз в 1.7 сек
-        inaccuracy: 6                # <<< было 15: теперь стреляет точнее
-        recoil: 2.5                  # <<< ствол откатывается при выстреле
+        reload: 100
+        inaccuracy: 6
+        recoil: 2.5
         recoilTime: 20
-        heatColor: 7dff52            # <<< свечение ствола зелёное, под палитру юнита
+        heatColor: 7dff52
         cooldownTime: 45
         buildingDamageMultiplier: 0.1
 
@@ -79,6 +76,7 @@ weapons: [
         }
         bullet: {
             type: BasicBulletType
+            collidesTeam: true
             sprite: circle-bullet
             speed: 5.5
             lifetime: 50
@@ -100,7 +98,6 @@ weapons: [
             weaveScale: 6
             weaveMag: 2
             healPercent: 3
-
 
             trailColor: b8ff82
             trailLength: 8
@@ -188,8 +185,6 @@ weapons: [
         }
     }
     {
-        # ПРАВЫЙ СТВОЛ: зеркально левому, но с задержкой 25 тиков,
-        # чтобы стволы били по очереди (левый, потом правый).
         name: gleam-weaponr
         x: 0
         y: 0
@@ -210,10 +205,11 @@ weapons: [
         shoot: {
             shots: 2
             shotDelay: 7
-            firstShotDelay: 0       # <<< сдвиг относительно левого ствола
+            firstShotDelay: 0
         }
         bullet: {
             type: BasicBulletType
+            collidesTeam: true
             sprite: circle-bullet
             speed: 5.5
             lifetime: 50
@@ -235,7 +231,6 @@ weapons: [
             weaveScale: 6
             weaveMag: 2
             healPercent: 3
-
 
             trailColor: b8ff82
             trailLength: 8
@@ -310,7 +305,6 @@ weapons: [
             bulletInterval: 30
             intervalBullets: 1
             intervalBullet: {
-            
                 type: LightningBulletType
                 damage: 7
                 collidesTeam: true
