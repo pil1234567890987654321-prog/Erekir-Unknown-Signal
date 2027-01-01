@@ -1,0 +1,58 @@
+parent: sun
+radius: 0.12
+
+orbitRadius: 9
+orbitOffset: -25
+tidalLock: true
+
+alwaysUnlocked: true
+accessible: true
+visible: true
+
+hasAtmosphere: false
+updateLighting: false
+drawOrbit: false
+
+startSector: 0
+defaultEnv: [space]
+
+camRadius: 0.75
+minZoom: 0.6
+maxZoom: 2
+
+icon: commandRally
+iconColor: "C18BCE"
+
+generator: {
+    min: 18
+    max: 24
+
+    radMin: 12
+    radMax: 35
+
+    iceChance: 0.05
+    carbonChance: 0.3
+    berylChance: 0.15
+    ferricChance: 0.5
+}
+camRadius: 0.27
+minZoom: 0.5
+maxZoom: 2
+mesh: {
+    type: NoiseMesh
+    seed: -24
+    divisions: 2
+    radius: 0.12
+    octaves: 2
+    persistence: 0.55
+    scale: 0.45
+    mag: 14
+
+    color1: "292936"
+    color2: "A56B48"
+
+    colorOct: 3
+    colorPersistence: 0.6
+    colorScale: 0.38
+    colorThreshold: 0.42
+}
