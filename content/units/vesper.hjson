@@ -249,9 +249,9 @@ weapons: [
             armorMultiplier: 2
             damage: 51.2
             damageInterval: 3
-            length: 430
+            length: 365
             width: 14
-            lifetime: 150
+            lifetime: 200
             fadeTime: 16
             largeHit: true
             collidesAir:
@@ -565,9 +565,9 @@ abilities: [
         type: EnergyFieldAbility
         maxTargets: 35
         damage: 30
-        range: 330
+        range: 370
         color: d7f08b
-        reload: 30
+        reload: 25
         healPercent: 1
         sameTypeHealMult: 0.256
         status: ew-jam-weak
@@ -580,9 +580,9 @@ abilities: [
         type: EnergyFieldAbility
         maxTargets: 32
         damage: 30
-        range: 320
+        range: 360
         color: d7f08b
-        reload: 30
+        reload: 25
         healPercent: 1
         sameTypeHealMult: 0.256
         status: ew-jam
@@ -601,8 +601,8 @@ abilities: [
     }
     {
         type: EnergyFieldAbility
-        reload: 30
-        range: 325
+        reload: 25
+        range: 365
         damage: 40
         maxTargets: 64
         hitBuildings: false
