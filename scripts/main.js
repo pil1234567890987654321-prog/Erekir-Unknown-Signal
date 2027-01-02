@@ -1,7 +1,7 @@
 // Erekir: Unknown Signal
 // Intro sequence :)
 
-require("diamond-octahedron");
+//require("diamond-octahedron");
 //require("cutscene");
 require("solace");
 require("prism");
@@ -128,30 +128,26 @@ Events.on(ContentInitEvent, () => {
     block.drawer = new DrawMulti(block.drawer, ring);
 });
 
-//obsidian wall logic
 Events.on(ContentInitEvent, () => {
     const wall = Vars.content.block("erekir-lost-sectors-obsidian-wall");
     if (wall == null) { Log.err("стена не найдена"); return; }
 
     wall.buildType = () => extend(Wall.WallBuild, wall, {
-        heal() {},
-        damaged() { return false; },
-
-        draw() {
-            this.super$draw();
-            if (this.health >= this.maxHealth || this.block.size > 7) return;
-
-            const lost = 1 - this.healthf();
-            const stage = Mathf.clamp(Math.floor(lost * 8), 0, 7);
-            const z = Draw.z();
-
-            Draw.z(Layer.blockCracks);
-            Draw.colorl(0.2, 0.1 + lost * 0.6);
-            Draw.rect(Vars.renderer.blocks.cracks[this.block.size - 1][stage], this.x, this.y, (this.pos() % 4) * 90);
-            Draw.color();
-            Draw.z(z);
-        }
+        heal() {} // любое лечение ничего не делает
     });
 });
 
 
+
+
+
+
+
+Events.on(ContentInitEvent, () => {
+    const planet = Vars.content.planet("erekir-lost-sectors-diamond");
+    if (planet == null) { Log.err("астероид не найден"); return; }
+
+    Vars.content.blocks().each(b => {
+        if (b.shownPlanets.contains(Planets.erekir)) b.shownPlanets.add(planet);
+    });
+});
