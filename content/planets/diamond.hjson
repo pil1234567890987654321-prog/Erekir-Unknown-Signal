@@ -1,58 +1,90 @@
-parent: sun
-radius: 0.12
+type: planet
+generator:{
+    min: 5
+    max: 5
+    octaves: 2
+    persistence: 0.9
+    scale: 12
+    mag: 0.2    
+    tresh: 1
+    foct: 3
+    fmag: 0.3
+    fscl: 020
+    fper: 0.6
+    radMin: 2
+    radMax: 10
+    stoneChance: 0
+      iceChance: 0.5
+  carbonChance: 1
+  berylChance: 0
+  ferricChance: 0
+}
+
+
 
 orbitRadius: 9
 orbitOffset: -25
-tidalLock: true
-
-alwaysUnlocked: true
+parent: sun
+localizedName: "[#d1efff]Alpha Outpost"
+radius: 0.5
+minZoom: 0.9
+atmosphereRadIn: 0.01
+atmosphereRadOut: 0.15
+localizedName: alpha outpost
+description: "A small asteroid with some ennemy forces and a semi-abandoned base. Its proximity to the sun makes it extremely hot."
+defaultEnv: 17
 accessible: true
-visible: true
-
-hasAtmosphere: false
-updateLighting: false
+clearSectorOnLose: true,
+allowSectorInvasion: false,
+allowLaunchToNumbered: false,
 drawOrbit: false
-
-startSector: 0
-defaultEnv: [space]
-
-camRadius: 0.75
-minZoom: 0.6
-maxZoom: 2
-
-icon: commandRally
-iconColor: "C18BCE"
-
-generator: {
-    min: 18
-    max: 24
-
-    radMin: 12
-    radMax: 35
-
-    iceChance: 0.05
-    carbonChance: 0.3
-    berylChance: 0.15
-    ferricChance: 0.5
-}
-camRadius: 0.27
-minZoom: 0.5
-maxZoom: 2
+alwaysUnlocked: true
+    hiddenItems: [
+        "copper",
+        "lead",
+        "scrap",
+        "coal",
+        "titanium",
+        "plastanium",
+        "spore-pod",
+        "blast-compound",
+        "pyratite",
+        "metaglass",
+    ],
+itemWhiteList: [
+"beryllium",
+"graphite",
+"sand",
+"oxide",
+"silicon",
+"phase-fabric",
+"surge-alloy",
+"tungsten",
+"thorium",
+"carbide",
+erekir-lost-sectors-Resonite,
+erekir-lost-sectors-cryxium,
+erekir-lost-sectors-granulate,
+erekir-lost-sectors-obsidian,
+]
+bloom: true
+orbitOffset: 30
+updateLighting: false
+tidalLock: true
 mesh: {
-    type: NoiseMesh
-    seed: -24
-    divisions: 2
-    radius: 0.12
-    octaves: 2
-    persistence: 0.55
-    scale: 0.45
-    mag: 14
-
-    color1: "292936"
-    color2: "A56B48"
-
-    colorOct: 3
-    colorPersistence: 0.6
-    colorScale: 0.38
-    colorThreshold: 0.42
-}
+  type: NoiseMesh
+  divisions: 3
+  radius: 0.2
+  planet: alpha-outpost
+  color1: 1b272e
+  color2: 7d3422
+  octaves: 6
+  persistence: 2
+  scale: 1
+  mag: 5
+  coct: 4
+  cper: 1.4
+  cscl: 0.3
+  cthresh: 0.01
+  }
+iconColor: ffd2a3
