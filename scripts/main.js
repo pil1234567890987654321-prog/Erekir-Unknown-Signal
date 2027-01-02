@@ -1,8 +1,8 @@
 // Erekir: Unknown Signal
 // Intro sequence :)
 
-//require("diamond-octahedron");
-//require("cutscene");
+require("diamond-octahedron");
+require("cutscene");
 require("solace");
 require("prism");
 require("vesper");
