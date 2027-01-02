@@ -39,6 +39,6 @@ description:
     [[]#8a8a8a]Languages:[[]] [[]#00d9ff]English[[]], [[]#ff8a24]Russian[[]]
     '''
 
-version: v1.2
+version: v1.2.1
 
 minGameVersion: 160
